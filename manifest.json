@@ -1,0 +1,50 @@
+{
+  "name": "Rift Tactics",
+  "short_name": "Rift Tactics",
+  "id": "/",
+  "description": "Free turn-based grid tactics game — 2-mech solo campaign, 21 tactical cards, and online 1v1–5v5, 1v2 & 2v3 WebRTC PvP.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0b0e13",
+  "theme_color": "#0d1117",
+  "categories": ["games", "strategy"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Solo Campaign",
+      "short_name": "Solo",
+      "description": "Deploy your 2-mech squad across 5 sectors",
+      "url": "./?mode=solo",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Online PvP",
+      "short_name": "PvP",
+      "description": "Host or join a 1v1–5v5 room",
+      "url": "./?mode=online",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
